@@ -1,0 +1,564 @@
+<mxfile host="app.diagrams.net" agent="Antigravity" pages="8">
+  <diagram id="act-login" name="activity - เข้าสู่ระบบ">
+    <mxGraphModel dx="1935" dy="973" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="l_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;" value="Activity Diagram 1: เข้าสู่ระบบ (UC-02)" vertex="1">
+          <mxGeometry height="30" width="380" x="90" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="l_frame" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="660" width="650" x="90" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="l_start" parent="1" style="ellipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="26" width="26" x="325" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="l_s1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="เปิดหน้าเข้าสู่ระบบ" vertex="1">
+          <mxGeometry height="50" width="220" x="228" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="l_s2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="กรอก username และ password" vertex="1">
+          <mxGeometry height="50" width="220" x="228" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="l_s3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="ตรวจสอบข้อมูลกับตาราง users&#xa;(password_verify)" vertex="1">
+          <mxGeometry height="55" width="220" x="228" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="l_d1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="ข้อมูลถูกต้อง?" vertex="1">
+          <mxGeometry height="80" width="140" x="268" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="l_err" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="แจ้งเตือน:&#xa;ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง" vertex="1">
+          <mxGeometry height="56" width="200" x="500" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="l_ok" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="สร้าง Session และเข้าสู่หน้าหลัก&#xa;(customer / admin)" vertex="1">
+          <mxGeometry height="55" width="230" x="223" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="l_end" parent="1" style="ellipse;shape=doubleEllipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="26" width="26" x="325" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="le1" edge="1" parent="1" source="l_start" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="l_s1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="le2" edge="1" parent="1" source="l_s1" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="l_s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="le3" edge="1" parent="1" source="l_s2" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="l_s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="le4" edge="1" parent="1" source="l_s3" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="l_d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="le5" edge="1" parent="1" source="l_d1" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="l_err" value="ไม่ถูกต้อง">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="le6" edge="1" parent="1" source="l_err" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="l_s2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="265" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="le7" edge="1" parent="1" source="l_d1" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="l_ok" value="ถูกต้อง">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="le8" edge="1" parent="1" source="l_ok" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="l_end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="act-booking" name="activity - จองนัดหมายและคำนวณราคา">
+    <mxGraphModel dx="2764" dy="1389" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="920" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="b_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;" value="Activity Diagram 2: จองนัดหมายและคำนวณราคา (UC-05, UC-06)" vertex="1">
+          <mxGeometry height="30" width="540" x="60" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="b_frame" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="790" width="710" x="60" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="b_start" parent="1" style="ellipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="26" width="26" x="342" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="b_s1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="เลือกสัตว์เลี้ยง, บริการ, วันที่เริ่มต้น&#xa;และระบุจำนวนวัน" vertex="1">
+          <mxGeometry height="55" width="250" x="230" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="b_d1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="start_date &gt;= วันนี้?" vertex="1">
+          <mxGeometry height="80" width="160" x="275" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="b_err1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="แจ้งเตือน: ห้ามจองวันย้อนหลัง" vertex="1">
+          <mxGeometry height="54" width="200" x="530" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="b_d2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="unit_type == &#39;per_time&#39;?" vertex="1">
+          <mxGeometry height="80" width="180" x="265" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="b_t1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="กำหนด days = 1" vertex="1">
+          <mxGeometry height="50" width="180" x="105" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="b_t2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="ใช้ค่า days ที่กรอก (&gt;= 1)" vertex="1">
+          <mxGeometry height="50" width="190" x="435" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="b_calc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="คำนวณราคารวม&#xa;total_price = price_per_unit * days" vertex="1">
+          <mxGeometry height="55" width="250" x="230" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="b_save" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="บันทึกลงตาราง appointments&#xa;(status = &#39;pending&#39;)" vertex="1">
+          <mxGeometry height="55" width="250" x="230" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="b_end" parent="1" style="ellipse;shape=doubleEllipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="26" width="26" x="342" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="be1" edge="1" parent="1" source="b_start" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="b_s1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="be2" edge="1" parent="1" source="b_s1" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="b_d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="be3" edge="1" parent="1" source="b_d1" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="b_err1" value="ไม่ใช่">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="be4" edge="1" parent="1" source="b_err1" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="b_s1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="172" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="be5" edge="1" parent="1" source="b_d1" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="b_d2" value="ใช่">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="be6" edge="1" parent="1" source="b_d2" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="b_t1" value="ใช่">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="be7" edge="1" parent="1" source="b_d2" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="b_t2" value="ไม่ใช่ (per_day)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="be8" edge="1" parent="1" source="b_t1" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="b_calc">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="612" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="be9" edge="1" parent="1" source="b_t2" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="b_calc">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="612" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="be10" edge="1" parent="1" source="b_calc" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="b_save">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="be11" edge="1" parent="1" source="b_save" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="b_end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="act-status" name="activity - อัปเดตสถานะนัดหมาย">
+    <mxGraphModel dx="3365" dy="1691" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s_title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;" value="Activity Diagram 3: อัปเดตสถานะการนัดหมาย (UC-09)" vertex="1">
+          <mxGeometry height="30" width="460" x="80" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="s_frame" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="660" width="670" x="80" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="s_start" parent="1" style="ellipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="26" width="26" x="320" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="s_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="Admin เปิดหน้ารายการนัดหมาย" vertex="1">
+          <mxGeometry height="50" width="230" x="218" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="s_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="เลือกรายการที่ต้องการอัปเดต" vertex="1">
+          <mxGeometry height="50" width="230" x="218" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="s_d1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="สถานะปัจจุบันเป็น&#xa;completed / cancelled?" vertex="1">
+          <mxGeometry height="90" width="190" x="238" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="s_err" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="แจ้งเตือน: ไม่สามารถแก้ไข&#xa;รายการที่ปิดงานแล้ว" vertex="1">
+          <mxGeometry height="56" width="205" x="505" y="347" as="geometry" />
+        </mxCell>
+        <mxCell id="s_3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="เลือกสถานะใหม่&#xa;(confirmed / completed / cancelled)" vertex="1">
+          <mxGeometry height="55" width="240" x="213" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="s_4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="อัปเดต status ในตาราง appointments&#xa;และแสดงผลรายการล่าสุด" vertex="1">
+          <mxGeometry height="55" width="250" x="208" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="s_end" parent="1" style="ellipse;shape=doubleEllipse;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="26" width="26" x="320" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="se1" edge="1" parent="1" source="s_start" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="s_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se2" edge="1" parent="1" source="s_1" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="s_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se3" edge="1" parent="1" source="s_2" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="s_d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se4" edge="1" parent="1" source="s_d1" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="s_err" value="ใช่">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se5" edge="1" parent="1" source="s_err" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="s_end">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="608" y="663" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="se6" edge="1" parent="1" source="s_d1" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="s_3" value="ไม่ใช่">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se7" edge="1" parent="1" source="s_3" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="s_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se8" edge="1" parent="1" source="s_4" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="s_end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="NC0LcsvFbmOohDtrW0HS" name="class-diagram">
+    <mxGraphModel dx="1935" dy="973" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XjClaNzWiAksoUzrvgZB-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;" value="Class Diagram ระบบ PetCare Booking System" vertex="1">
+          <mxGeometry height="30" width="440" x="383" y="203.33334350585938" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="630" width="960" x="383" y="238.33334350585938" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-3" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=28;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="User" vertex="1">
+          <mxGeometry height="225" width="230" x="423" y="273.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-4" parent="XjClaNzWiAksoUzrvgZB-3" style="text;html=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#000000;fillColor=#ffffff;" value="- userId : int&#xa;- username : string&#xa;- passwordHash : string&#xa;- fullName : string&#xa;- phone : string&#xa;- role : string&#xa;- createdAt : datetime" vertex="1">
+          <mxGeometry height="122" width="230" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-5" parent="XjClaNzWiAksoUzrvgZB-3" style="text;html=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#000000;fillColor=#ffffff;" value="+ register()&#xa;+ login()&#xa;+ logout()" vertex="1">
+          <mxGeometry height="75" width="230" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-6" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=28;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="Pet" vertex="1">
+          <mxGeometry height="215" width="230" x="423" y="598.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-7" parent="XjClaNzWiAksoUzrvgZB-6" style="text;html=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#000000;fillColor=#ffffff;" value="- petId : int&#xa;- userId : int&#xa;- petName : string&#xa;- species : string&#xa;- breed : string&#xa;- note : string" vertex="1">
+          <mxGeometry height="108" width="230" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-8" parent="XjClaNzWiAksoUzrvgZB-6" style="text;html=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#000000;fillColor=#ffffff;" value="+ addPet()&#xa;+ updatePet()&#xa;+ deletePet()&#xa;+ listByUser()" vertex="1">
+          <mxGeometry height="79" width="230" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-9" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=28;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="Appointment" vertex="1">
+          <mxGeometry height="260" width="240" x="773" y="428.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-10" parent="XjClaNzWiAksoUzrvgZB-9" style="text;html=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#000000;fillColor=#ffffff;" value="- appointmentId : int&#xa;- userId : int&#xa;- petId : int&#xa;- serviceId : int&#xa;- startDate : date&#xa;- days : int&#xa;- totalPrice : decimal&#xa;- status : string&#xa;- createdAt : datetime" vertex="1">
+          <mxGeometry height="150" width="240" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-11" parent="XjClaNzWiAksoUzrvgZB-9" style="text;html=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#000000;fillColor=#ffffff;" value="+ createBooking()&#xa;+ calculateTotal()&#xa;+ cancelBooking()&#xa;+ updateStatus()" vertex="1">
+          <mxGeometry height="82" width="240" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-12" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=28;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="Service" vertex="1">
+          <mxGeometry height="200" width="200" x="1103" y="458.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-13" parent="XjClaNzWiAksoUzrvgZB-12" style="text;html=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#000000;fillColor=#ffffff;" value="- serviceId : int&#xa;- serviceName : string&#xa;- pricePerUnit : decimal&#xa;- unitType : string&#xa;- isActive : bool" vertex="1">
+          <mxGeometry height="92" width="200" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-14" parent="XjClaNzWiAksoUzrvgZB-12" style="text;html=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;strokeColor=#000000;fillColor=#ffffff;" value="+ addService()&#xa;+ updateService()&#xa;+ listActive()" vertex="1">
+          <mxGeometry height="80" width="200" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-15" edge="1" parent="1" source="XjClaNzWiAksoUzrvgZB-3" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="XjClaNzWiAksoUzrvgZB-6" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-16" edge="1" parent="1" source="XjClaNzWiAksoUzrvgZB-3" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="XjClaNzWiAksoUzrvgZB-9" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="893" y="385.3333435058594" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-17" edge="1" parent="1" source="XjClaNzWiAksoUzrvgZB-6" style="edgeStyle=orthogonalEdgeStyle;endArrow=none;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="XjClaNzWiAksoUzrvgZB-9" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="893" y="718.3333435058594" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XjClaNzWiAksoUzrvgZB-18" edge="1" parent="1" source="XjClaNzWiAksoUzrvgZB-9" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="XjClaNzWiAksoUzrvgZB-12" value="1 : 0..*">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="zRFPkcYxn0pfEpXAhrvC" name="er-diagram">
+    <mxGraphModel dx="1613" dy="810" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="E-R Diagram ระบบ PetCare Booking System" vertex="1">
+          <mxGeometry height="30" width="420" x="384" y="239.33334350585938" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-2" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="500" width="960" x="384" y="274.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-3" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="ผู้ใช้งาน (users)" vertex="1">
+          <mxGeometry height="60" width="180" x="434" y="339.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-4" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="สัตว์เลี้ยง (pets)" vertex="1">
+          <mxGeometry height="60" width="180" x="434" y="629.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-5" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="การนัดหมาย (appointments)" vertex="1">
+          <mxGeometry height="60" width="210" x="774" y="484.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-6" parent="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="บริการ (services)" vertex="1">
+          <mxGeometry height="60" width="160" x="1134" y="484.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-7" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="เป็นเจ้าของ" vertex="1">
+          <mxGeometry height="60" width="110" x="469" y="484.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-8" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="จอง" vertex="1">
+          <mxGeometry height="60" width="100" x="829" y="339.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-9" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="เข้ารับบริการ" vertex="1">
+          <mxGeometry height="60" width="110" x="824" y="629.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-10" parent="1" style="rhombus;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="เลือกใช้" vertex="1">
+          <mxGeometry height="60" width="90" x="1014" y="484.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-11" edge="1" parent="1" source="FvDq5KMk-qmbZIexRU8R-3" style="endArrow=none;html=0;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="FvDq5KMk-qmbZIexRU8R-7" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-12" edge="1" parent="1" source="FvDq5KMk-qmbZIexRU8R-7" style="endArrow=none;html=0;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="FvDq5KMk-qmbZIexRU8R-4" value="m">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-13" edge="1" parent="1" source="FvDq5KMk-qmbZIexRU8R-3" style="endArrow=none;html=0;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="FvDq5KMk-qmbZIexRU8R-8" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-14" edge="1" parent="1" source="FvDq5KMk-qmbZIexRU8R-8" style="endArrow=none;html=0;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="FvDq5KMk-qmbZIexRU8R-5" value="m">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-15" edge="1" parent="1" source="FvDq5KMk-qmbZIexRU8R-4" style="endArrow=none;html=0;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="FvDq5KMk-qmbZIexRU8R-9" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-16" edge="1" parent="1" source="FvDq5KMk-qmbZIexRU8R-9" style="endArrow=none;html=0;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="FvDq5KMk-qmbZIexRU8R-5" value="m">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-17" edge="1" parent="1" source="FvDq5KMk-qmbZIexRU8R-6" style="endArrow=none;html=0;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="FvDq5KMk-qmbZIexRU8R-10" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FvDq5KMk-qmbZIexRU8R-18" edge="1" parent="1" source="FvDq5KMk-qmbZIexRU8R-10" style="endArrow=none;html=0;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="FvDq5KMk-qmbZIexRU8R-5" value="m">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="l71D5FVzXFYCKjXyvT8w" name="use-case-diagram">
+    <mxGraphModel dx="1460" dy="734" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="7bsfMzg8hZzs34aOGRd--1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="0.0 PetCare Booking System" vertex="1">
+          <mxGeometry height="30" width="280" x="530" y="225.33334350585938" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="690" width="740" x="530" y="260.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="ลูกค้า (Customer)" vertex="1">
+          <mxGeometry height="60" width="30" x="400" y="535.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;" value="ผู้ดูแลระบบ (Admin)" vertex="1">
+          <mxGeometry height="60" width="30" x="1360" y="585.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="1.0 สมัครสมาชิก" vertex="1">
+          <mxGeometry height="55" width="200" x="575" y="290.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="2.0 เข้าสู่ระบบ / ออกจากระบบ" vertex="1">
+          <mxGeometry height="55" width="220" x="820" y="320.0033435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="3.0 จัดการข้อมูลสัตว์เลี้ยง" vertex="1">
+          <mxGeometry height="55" width="200" x="720" y="450.0033435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="4.0 ดูรายการบริการและราคา" vertex="1">
+          <mxGeometry height="55" width="220" x="790" y="525.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="5.0 จองนัดหมาย" vertex="1">
+          <mxGeometry height="55" width="190" x="630" y="600.0033435058593" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="6.0 คำนวณราคารวม" vertex="1">
+          <mxGeometry height="55" width="180" x="980" y="618.0033435058593" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--11" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="7.0 ยกเลิกการนัดหมาย" vertex="1">
+          <mxGeometry height="55" width="210" x="790" y="770.0033435058593" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="10.0 ดูประวัติ / ค้นหานัดหมาย" vertex="1">
+          <mxGeometry height="55" width="220" x="785" y="880.0033435058593" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--13" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="8.0 จัดการบริการและราคา" vertex="1">
+          <mxGeometry height="55" width="205" x="1070" y="360.0033435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="9.0 อัปเดตสถานะนัดหมาย" vertex="1">
+          <mxGeometry height="55" width="205" x="1080" y="800.0033435058593" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--15" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--9" style="endArrow=open;endSize=10;dashed=1;html=0;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="7bsfMzg8hZzs34aOGRd--10" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--16" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--3" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--17" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--3" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--18" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--3" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--19" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--3" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--20" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--3" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--21" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--3" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--22" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--3" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--23" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--4" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--24" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--4" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--25" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--4" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--26" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--4" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--27" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--4" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="7bsfMzg8hZzs34aOGRd--28" edge="1" parent="1" source="7bsfMzg8hZzs34aOGRd--4" style="endArrow=none;html=1;rounded=0;strokeColor=#000000;" target="7bsfMzg8hZzs34aOGRd--12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="eOhWLc7F4DpOiAGCd-yG" name="architecture">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LAhVQg7hSeHzxdG_ZnBL-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;" value="ผังสถาปัตยกรรมระบบ PetCare Booking System (XAMPP)" vertex="1">
+          <mxGeometry height="30" width="520" x="396" y="180.33334350585938" as="geometry" />
+        </mxCell>
+        <mxCell id="LAhVQg7hSeHzxdG_ZnBL-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="430" width="960" x="396" y="215.33334350585938" as="geometry" />
+        </mxCell>
+        <mxCell id="LAhVQg7hSeHzxdG_ZnBL-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="Client&#xa;Web Browser&#xa;(http://localhost/petcare-booking)" vertex="1">
+          <mxGeometry height="90" width="210" x="431" y="360.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="LAhVQg7hSeHzxdG_ZnBL-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=12;fillColor=none;strokeColor=#000000;strokeWidth=1.2;dashed=1;" value="XAMPP Server (Localhost)" vertex="1">
+          <mxGeometry height="350" width="600" x="716" y="255.33334350585938" as="geometry" />
+        </mxCell>
+        <mxCell id="LAhVQg7hSeHzxdG_ZnBL-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="Apache + PHP 8.2&#xa;(booking-form.php,&#xa;appointments.php, db.php)" vertex="1">
+          <mxGeometry height="90" width="156" x="820" y="360.33" as="geometry" />
+        </mxCell>
+        <mxCell id="LAhVQg7hSeHzxdG_ZnBL-6" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#ffffff;strokeColor=#000000;fontSize=12;" value="MariaDB&#xa;ฐานข้อมูล: petcare_db&#xa;(Port 3306)" vertex="1">
+          <mxGeometry height="100" width="190" x="1076" y="305.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="LAhVQg7hSeHzxdG_ZnBL-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="phpMyAdmin&#xa;(จัดการฐานข้อมูล&#xa;http://localhost/phpmyadmin)" vertex="1">
+          <mxGeometry height="80" width="200" x="1071" y="480.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="LAhVQg7hSeHzxdG_ZnBL-8" edge="1" parent="1" source="LAhVQg7hSeHzxdG_ZnBL-3" style="endArrow=open;startArrow=open;endSize=8;startSize=8;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="LAhVQg7hSeHzxdG_ZnBL-5" value="HTTP Request / Response">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LAhVQg7hSeHzxdG_ZnBL-9" edge="1" parent="1" source="LAhVQg7hSeHzxdG_ZnBL-5" style="endArrow=open;startArrow=open;endSize=8;startSize=8;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="LAhVQg7hSeHzxdG_ZnBL-6" value="PDO / SQL">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LAhVQg7hSeHzxdG_ZnBL-10" edge="1" parent="1" source="LAhVQg7hSeHzxdG_ZnBL-7" style="endArrow=open;endSize=8;dashed=1;html=1;rounded=0;strokeColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" target="LAhVQg7hSeHzxdG_ZnBL-6" value="จัดการตาราง / Import SQL">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="xWfAm2RRLJB_EirEnZfr" name="branch-diagram">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;" value="Branch Diagram - Repository: 103-Mini-Project-PetCare" vertex="1">
+          <mxGeometry height="30" width="540" x="328" y="264.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="400" width="960" x="328" y="299.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=12;" value="main" vertex="1">
+          <mxGeometry height="36" width="110" x="358" y="384.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=11;" value="feature/1-booking" vertex="1">
+          <mxGeometry height="36" width="140" x="358" y="529.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;" value="c1&#xa;Initial" vertex="1">
+          <mxGeometry height="56" width="56" x="523" y="374.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;" value="c2&#xa;Docs/SQL" vertex="1">
+          <mxGeometry height="56" width="56" x="653" y="374.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=10;" value="PR #2&#xa;Merge" vertex="1">
+          <mxGeometry height="56" width="56" x="1033" y="374.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontStyle=1;fontSize=10;" value="Release&#xa;v1.0.0" vertex="1">
+          <mxGeometry height="56" width="56" x="1168" y="374.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;" value="c3&#xa;db.php" vertex="1">
+          <mxGeometry height="56" width="56" x="758" y="519.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=10;" value="c4&#xa;booking" vertex="1">
+          <mxGeometry height="56" width="56" x="893" y="519.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Tag: v0.1.0" vertex="1">
+          <mxGeometry height="28" width="90" x="636" y="324.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=11;" value="Tag: v1.0.0" vertex="1">
+          <mxGeometry height="28" width="90" x="1151" y="324.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-13" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=11;" value="อ้างอิง Issue #1: สร้างโมดูลจองนัดหมายและคำนวณราคา (PHP + XAMPP)" vertex="1">
+          <mxGeometry height="30" width="440" x="658" y="619.3333435058594" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-14" edge="1" parent="1" source="3AWEci6Zu7yFcGo6Uz4w-5" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="3AWEci6Zu7yFcGo6Uz4w-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-15" edge="1" parent="1" source="3AWEci6Zu7yFcGo6Uz4w-6" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="3AWEci6Zu7yFcGo6Uz4w-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-16" edge="1" parent="1" source="3AWEci6Zu7yFcGo6Uz4w-7" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="3AWEci6Zu7yFcGo6Uz4w-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-17" edge="1" parent="1" source="3AWEci6Zu7yFcGo6Uz4w-6" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;fontSize=10;labelBackgroundColor=#ffffff;" target="3AWEci6Zu7yFcGo6Uz4w-9" value="branch">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="681" y="547.3333435058594" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-18" edge="1" parent="1" source="3AWEci6Zu7yFcGo6Uz4w-9" style="endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;" target="3AWEci6Zu7yFcGo6Uz4w-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-19" edge="1" parent="1" source="3AWEci6Zu7yFcGo6Uz4w-10" style="edgeStyle=orthogonalEdgeStyle;endArrow=open;endSize=8;html=1;rounded=0;strokeColor=#000000;fontSize=10;labelBackgroundColor=#ffffff;" target="3AWEci6Zu7yFcGo6Uz4w-7" value="PR + Review">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1061" y="547.3333435058594" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-20" edge="1" parent="1" source="3AWEci6Zu7yFcGo6Uz4w-11" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;" target="3AWEci6Zu7yFcGo6Uz4w-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3AWEci6Zu7yFcGo6Uz4w-21" edge="1" parent="1" source="3AWEci6Zu7yFcGo6Uz4w-12" style="endArrow=none;dashed=1;html=1;strokeColor=#000000;" target="3AWEci6Zu7yFcGo6Uz4w-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
