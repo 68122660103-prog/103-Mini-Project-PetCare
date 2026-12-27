@@ -16,8 +16,7 @@
 ├── diagrams/
 │   └── 103-Mini-Project-PetCare.drawio # รวมแผนภาพทั้งหมด 8 หน้า
 ├── docs/
-│   ├── SCM-Mini-Project-PetCare.docx
-│   └── Chapter3-OOAD-PetCare.docx
+│   └── SCM-Mini-Project-PetCare.docx
 └── src/                        # โมดูลจองนัดหมายและคำนวณราคา (1 Module)
     ├── db.php
     ├── booking-form.php
